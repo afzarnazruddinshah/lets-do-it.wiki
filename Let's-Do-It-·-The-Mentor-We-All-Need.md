@@ -4,7 +4,7 @@ This is a Productivity tool to help people increase their productivity and utili
 ### Problem Statement:
 Most of us believe we are not having enough time to do what we want to do. We end up procrastinating, losing our time and our opportunities, thereby embracing misery. Even if we start something new, for example, doing an online course, we fall short, not continuing the efforts. 
 
-###Solution:
+### Solution:
 We need a companion. We need a Mentor who can guide us through the hardships, make us realize that we have more time than needed, provide timely feedback and be a part of our Success Story. 
 
 ### Goals Of this Project:
